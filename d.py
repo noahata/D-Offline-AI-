@@ -16,6 +16,7 @@ HTML = r"""
 <meta name="viewport" content="width=1200, initial-scale=0.32, minimum-scale=0.25, maximum-scale=2.0, user-scalable=yes">
 <meta name="theme-color" content="#080b14">
 <title>D² Offline AI — Intelligence Without Internet</title>
+<meta name="google-site-verification" content="E25tFdITpREwYl_i8ttwgLXgS9QT88cVZyXR7NFU1Wc" />
 <meta name="description" content="Experience AI directly on your Android phone without an internet connection. Download D² Offline AI and learn how to import AI models.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
@@ -142,6 +143,7 @@ section.content{padding:75px 0}
 }
 </style>
 </head>
+
 <body>
 <div class="container">
 <nav>
